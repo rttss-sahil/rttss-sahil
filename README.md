@@ -1,5 +1,9 @@
 # Sahil Rathee (`rttss-sahil`)
 
+<!-- github-badges:start -->
+[![Followers](https://img.shields.io/github/followers/rttss-sahil?style=flat-square&logo=github&label=Followers)](https://github.com/rttss-sahil?tab=followers) [![Profile Views](https://komarev.com/ghpvc/?username=rttss-sahil&style=flat-square&color=0e75b6)](https://github.com/rttss-sahil) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/rttss-sahil?tab=repositories)
+<!-- github-badges:end -->
+
 **Senior Software Engineer & AI Architect** • Financial Systems Engineering • Scalable Cloud Infrastructure • Agentic AI Workflows
 
 [![Open to Work](https://img.shields.io/badge/Status-OPEN_TO_WORK-00d26a?style=for-the-badge&logo=statuspage&logoColor=white)](https://artits.infortts.site)
@@ -63,3 +67,32 @@ I am a **Senior Software Engineer & AI Architect** with 4+ years of experience e
 - 💼 **LinkedIn:** [linkedin.com/in/rttss-sahil](https://linkedin.com/in/rttss-sahil)
 - 💻 **LeetCode:** [leetcode.com/u/artits](https://leetcode.com/u/artits/)
 - ✉️ **Email:** [sahil.artits.rathee@gmail.com](mailto:sahil.artits.rathee@gmail.com) • [sahil@infortts.site](mailto:sahil@infortts.site)
+
+<!-- github-insights:start -->
+
+---
+
+## GitHub Stats & Contributions
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rttss-sahil&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rttss-sahil&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rttss-sahil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+[![Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rttss-sahil&theme=tokyo-night&hide_border=true)](https://github.com/rttss-sahil)
+
+## Star History
+
+<a href="https://star-history.com/#InforttsOrg/project-waptia,InforttsOrg/project-care4u,InforttsOrg/project-artits,InforttsOrg/project-ediacara,InforttsOrg/shared,rttss-sahil/courtpulse&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-waptia,InforttsOrg/project-care4u,InforttsOrg/project-artits,InforttsOrg/project-ediacara,InforttsOrg/shared,rttss-sahil/courtpulse&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=InforttsOrg/project-waptia,InforttsOrg/project-care4u,InforttsOrg/project-artits,InforttsOrg/project-ediacara,InforttsOrg/shared,rttss-sahil/courtpulse&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=InforttsOrg/project-waptia,InforttsOrg/project-care4u,InforttsOrg/project-artits,InforttsOrg/project-ediacara,InforttsOrg/shared,rttss-sahil/courtpulse&type=Date" />
+  </picture>
+</a>
+
+<!-- github-insights:end -->
